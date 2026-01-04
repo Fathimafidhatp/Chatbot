@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat bot</title>
+    <link rel="stylesheet" href="/static/style.css">
+
+      <!-- Link to Font Awesome CDN for icons -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+</head>
+<body>
+    <div class="container">
+        <header class="chat-header">
+            <div class="bot-info">
+            <img src="/static/logo.jpg" alt="" class="bot-header-logo">
+
+            <h3>MyBot</h3>
+            </div>
+        </header>
+
+        <!-- chatboxdiv where message will be dynamically added -->
+        <div class="chatbox" id="chatbox">
+        </div>
+        <!-- input area for user to type message and send button -->
+        <div class="input-area">
+            
+            <input type="text" placeholder="Type a message...." id="inputMessage" autocorrect="on" >
+            <button id="sendButton">
+                <i class="fa-solid fa-paper-plane"></i>
+
+            </button>
+        </div>
+    </div>
+  <script src="/static/script.js"></script>
+
+    
+</body>
+</html>
